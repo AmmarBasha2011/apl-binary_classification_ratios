@@ -1,0 +1,20 @@
+{
+  "name": "binary_classification_ratios",
+  "package": "binary-classification-ratios",
+  "version": "1.0.0",
+  "title": "مكتبة binary_classification_ratios — مكتبة binary_classification_ratios للغة APL للغة APL",
+  "description": "مكتبة binary_classification_ratios للغة APL. كلمات عربية للغة APL تلف حزمة binary_classification_ratios.",
+  "entry": "binary_classification_ratios_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "binary-classification-ratios"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "binary_classification_ratios"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-binary_classification_ratios"
+}
